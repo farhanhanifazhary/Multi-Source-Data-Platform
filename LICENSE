@@ -1,0 +1,62 @@
+# Open Use & Attribution License
+
+Copyright (c) 2026 Farhan Hanif Azhary
+
+## 1. Permission
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and its associated source code, to use, copy, modify, adapt, distribute, and build upon the software, subject to the conditions stated in this license.
+
+You are free to:
+- Use this project for personal, educational, or commercial purposes.
+- Copy and modify any portion of the source code.
+- Reuse individual functions, methods, algorithms, or other small code components.
+- Continue development, extend functionality, or create derivative projects based on this project.
+- Distribute original or modified versions of the project.
+
+## 2. Attribution Requirements
+
+Attribution is required when:
+
+- A substantial portion of this project's source code is reused.
+- The project's overall workflow, architecture, or implementation structure is adopted or substantially replicated.
+- This project is continued, extended, or developed further using its existing implementation.
+- A derivative project is substantially based on this project's code or implementation.
+
+When attribution is required, you must provide clear credit to the original author by including:
+
+**Original Author:** Farhan Hanif Azhary  
+**Original Repository:** [INSERT REPOSITORY URL]
+
+The attribution must be reasonably visible in the project's documentation, README, or another appropriate location.
+
+## 3. Exemptions from Attribution
+
+Attribution is not required when:
+
+- Only individual functions, methods, or small, isolated code snippets are reused.
+- A general programming technique, concept, or approach is independently implemented.
+- The reused code does not constitute a substantial portion of the original project's implementation or reproduce its overall workflow.
+
+This exemption applies only to limited and isolated code reuse, not to substantial reuse of the project's implementation.
+
+## 4. Modification and Distribution
+
+You may modify, redistribute, publish, or commercially distribute original or modified versions of this project, provided that the attribution requirements in Section 2 are fulfilled whenever applicable.
+
+You may not remove or misrepresent existing copyright notices or required attribution information from substantial portions of the original work.
+
+## 5. No Warranty
+
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF, OR INABILITY TO USE, THE SOFTWARE.
+
+## 6. Acceptance
+
+By using, copying, modifying, or distributing this software, you acknowledge that you have read, understood, and agreed to the terms of this license.
+
+---
+
+**Author:** Farhan Hanif Azhary  
+**License:** Open Use & Attribution License  
+**Copyright Year:** 2026
